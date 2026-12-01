@@ -44,6 +44,24 @@
       "license": "MIT"
     },
     {
+      "name": "spending-lens",
+      "source": {
+        "source": "github",
+        "repo": "andrealb022/spending-lens"
+      },
+      "description": "Analyses bank and payment-app exports into an offline HTML report: categories, subscriptions, bank costs, anomalies, possible Italian 730 deductions.",
+      "category": "productivity",
+      "tags": [
+        "personal-finance",
+        "bank-statement",
+        "subscriptions",
+        "italy"
+      ],
+      "homepage": "https://github.com/andrealb022/spending-lens",
+      "repository": "https://github.com/andrealb022/spending-lens",
+      "license": "MIT"
+    },
+    {
       "name": "organize",
       "source": {
         "source": "github",

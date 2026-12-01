@@ -25,6 +25,7 @@
 |---|---|---|
 | **Prism Brainstorm** | Generates many genuinely different ideas, or turns a vague idea into a short brief you approve before anything gets built. | [prism-brainstorm](https://github.com/andrealb022/prism-brainstorm) |
 | **Deadline Keeper** | Turns your documents into a calendar of deadlines with reminders, including dates nobody prints (inspections, ID renewals, taxes). Any country, full rule pack for Italy. | [deadline-keeper](https://github.com/andrealb022/deadline-keeper) |
+| **Spending Lens** | Turns your bank exports into an offline report: spending by category, subscriptions and price increases, bank costs, anomalies, possible 730 deductions. Built for Italian banks. | [spending-lens](https://github.com/andrealb022/spending-lens) |
 
 **Skills I contribute to**
 
@@ -38,7 +39,6 @@ Skills from other authors are pinned to a reviewed commit, so their changes reac
 
 **Coming soon**
 
-- A bank-statement analyzer for Italian banks: categories, trends and the subscriptions you forgot about.
 - An oral-exam coach for students: turns slides and notes into flashcards and a mock oral exam.
 
 ### Installation
@@ -57,6 +57,7 @@ Then install the skills you want:
 ```text
 /plugin install prism-brainstorm@andrealb022-skills
 /plugin install deadline-keeper@andrealb022-skills
+/plugin install spending-lens@andrealb022-skills
 /plugin install organize@andrealb022-skills
 ```
 
@@ -109,6 +110,7 @@ claude plugin validate .          # official Claude Code validation
 |---|---|---|
 | **Prism Brainstorm** | Genera tante idee davvero diverse, oppure trasforma un'idea vaga in un breve documento da approvare prima di iniziare. | [prism-brainstorm](https://github.com/andrealb022/prism-brainstorm) |
 | **Deadline Keeper** | Trasforma i tuoi documenti in un calendario di scadenze con promemoria, anche quelle che nessuno scrive (revisione, rinnovo documenti, tasse). Per ogni Paese, con un pacchetto completo per l'Italia. | [deadline-keeper](https://github.com/andrealb022/deadline-keeper) |
+| **Spending Lens** | Trasforma gli export della banca in un report offline: spese per categoria, abbonamenti e aumenti, costi bancari, anomalie, possibili detrazioni 730. Pensato per le banche italiane. | [spending-lens](https://github.com/andrealb022/spending-lens) |
 
 **Skill a cui contribuisco**
 
@@ -122,7 +124,6 @@ Le skill di altri autori sono bloccate su un commit verificato: le loro modifich
 
 **In arrivo**
 
-- Un analizzatore di estratti conto per le banche italiane: categorie, andamento delle spese e gli abbonamenti che avevi dimenticato.
 - Un allenatore per l'esame orale: trasforma slide e appunti in flashcard e in una simulazione d'interrogazione.
 
 ### Installazione
@@ -141,6 +142,7 @@ Poi installa le skill che ti servono:
 ```text
 /plugin install prism-brainstorm@andrealb022-skills
 /plugin install deadline-keeper@andrealb022-skills
+/plugin install spending-lens@andrealb022-skills
 /plugin install organize@andrealb022-skills
 ```
 
