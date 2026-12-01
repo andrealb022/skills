@@ -25,6 +25,25 @@
       "license": "MIT"
     },
     {
+      "name": "deadline-keeper",
+      "source": {
+        "source": "github",
+        "repo": "andrealb022/deadline-keeper"
+      },
+      "description": "Turns personal documents into a calendar of deadlines with reminders, computing implicit dates from official rules. Full rule pack for Italy.",
+      "category": "productivity",
+      "tags": [
+        "deadlines",
+        "reminders",
+        "calendar",
+        "ics",
+        "italy"
+      ],
+      "homepage": "https://github.com/andrealb022/deadline-keeper",
+      "repository": "https://github.com/andrealb022/deadline-keeper",
+      "license": "MIT"
+    },
+    {
       "name": "organize",
       "source": {
         "source": "github",
