@@ -1,6 +1,6 @@
 {
   "name": "andrealb022-skills",
-  "description": "Agent skills by andrealb022 for everyday work and life. Each skill lives in its own repository.",
+  "description": "Agent skills for everyday work and life, by andrealb022 and the projects he contributes to. Each skill lives in its own repository.",
   "owner": {
     "name": "andrealb022",
     "url": "https://github.com/andrealb022"
@@ -14,9 +14,37 @@
       },
       "description": "Brainstorming facilitator: generate many ideas, or turn a vague idea into an approved brief before building.",
       "category": "productivity",
-      "tags": ["brainstorming", "ideation", "planning", "requirements"],
+      "tags": [
+        "brainstorming",
+        "ideation",
+        "planning",
+        "requirements"
+      ],
       "homepage": "https://github.com/andrealb022/prism-brainstorm",
       "repository": "https://github.com/andrealb022/prism-brainstorm",
+      "license": "MIT"
+    },
+    {
+      "name": "organize",
+      "source": {
+        "source": "github",
+        "repo": "Attilio-Di-Vicino/organize-skill",
+        "sha": "de91e7807f945a910fa67413fbff544b2e315b01"
+      },
+      "description": "Tidy your computer your way: onboarding, folders emptied or sorted into sections, smart renaming, big-file archiving, Docker and cache cleanup. Asks before every action.",
+      "author": {
+        "name": "Attilio Di Vicino",
+        "url": "https://github.com/Attilio-Di-Vicino"
+      },
+      "category": "productivity",
+      "tags": [
+        "files",
+        "cleanup",
+        "organize",
+        "disk-space"
+      ],
+      "homepage": "https://github.com/Attilio-Di-Vicino/organize-skill",
+      "repository": "https://github.com/Attilio-Di-Vicino/organize-skill",
       "license": "MIT"
     }
   ]

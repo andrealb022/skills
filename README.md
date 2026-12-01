@@ -25,6 +25,16 @@
 |---|---|---|
 | **Prism Brainstorm** | Generates many genuinely different ideas, or turns a vague idea into a short brief you approve before anything gets built. | [prism-brainstorm](https://github.com/andrealb022/prism-brainstorm) |
 
+**Skills I contribute to**
+
+Created and owned by their authors. I'm a contributor, and I list them here because I use them and help improve them.
+
+| Skill | What it does | Author | Repository |
+|---|---|---|---|
+| **Organize** | Tidies your computer your way: a short onboarding, folders emptied or sorted into sections, smart renaming, big-file archiving, Docker and cache cleanup. Asks before every action. | [Attilio Di Vicino](https://github.com/Attilio-Di-Vicino) | [organize-skill](https://github.com/Attilio-Di-Vicino/organize-skill) |
+
+Skills from other authors are pinned to a reviewed commit, so their changes reach this catalog only after a check.
+
 **Coming soon**
 
 - A deadline keeper for Italian life admin: reads emails and PDFs (car tax, inspection, insurance, ID renewal) and puts reminders in your calendar.
@@ -46,6 +56,7 @@ Then install the skills you want:
 
 ```text
 /plugin install prism-brainstorm@andrealb022-skills
+/plugin install organize@andrealb022-skills
 ```
 
 Run `/plugin` to browse the catalog, and `/plugin marketplace update andrealb022-skills`
@@ -74,7 +85,7 @@ stars. The catalog gives you a single place to install them from.
 ### Adding a skill to the catalog
 
 1. The skill's repository needs `.claude-plugin/plugin.json` and `skills/<name>/SKILL.md`.
-2. Add an entry to `.claude-plugin/marketplace.json` with a `github` source.
+2. Add an entry to `.claude-plugin/marketplace.json` with a `github` source. For a skill by another author, set `author` and pin `sha` to the commit you reviewed.
 3. Add a row to the table above and an install line in both languages.
 4. Run the checks:
 
@@ -97,6 +108,16 @@ claude plugin validate .          # official Claude Code validation
 |---|---|---|
 | **Prism Brainstorm** | Genera tante idee davvero diverse, oppure trasforma un'idea vaga in un breve documento da approvare prima di iniziare. | [prism-brainstorm](https://github.com/andrealb022/prism-brainstorm) |
 
+**Skill a cui contribuisco**
+
+Create e gestite dai rispettivi autori. Io sono un contributor e le includo perché le uso e aiuto a migliorarle.
+
+| Skill | Cosa fa | Autore | Repository |
+|---|---|---|---|
+| **Organize** | Mette ordine nel computer come vuoi tu: un breve onboarding, cartelle svuotate o divise in sezioni, rinomina intelligente, archiviazione dei file grandi, pulizia di Docker e cache. Chiede conferma prima di ogni azione. | [Attilio Di Vicino](https://github.com/Attilio-Di-Vicino) | [organize-skill](https://github.com/Attilio-Di-Vicino/organize-skill) |
+
+Le skill di altri autori sono bloccate su un commit verificato: le loro modifiche arrivano nel catalogo solo dopo un controllo.
+
 **In arrivo**
 
 - Uno scadenzario per la burocrazia di casa: legge email e PDF (bollo, revisione, assicurazione, rinnovo documenti) e mette i promemoria nel tuo calendario.
@@ -118,6 +139,7 @@ Poi installa le skill che ti servono:
 
 ```text
 /plugin install prism-brainstorm@andrealb022-skills
+/plugin install organize@andrealb022-skills
 ```
 
 Con `/plugin` sfogli il catalogo, e con `/plugin marketplace update andrealb022-skills`
@@ -146,7 +168,7 @@ separate. Il catalogo ti dà un unico punto da cui installarle.
 ### Aggiungere una skill al catalogo
 
 1. La repository della skill deve avere `.claude-plugin/plugin.json` e `skills/<nome>/SKILL.md`.
-2. Aggiungi una voce in `.claude-plugin/marketplace.json` con una sorgente `github`.
+2. Aggiungi una voce in `.claude-plugin/marketplace.json` con una sorgente `github`. Per la skill di un altro autore, indica `author` e blocca `sha` sul commit che hai verificato.
 3. Aggiungi una riga alla tabella e la riga di installazione in entrambe le lingue.
 4. Esegui i controlli:
 

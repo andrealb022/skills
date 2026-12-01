@@ -58,9 +58,12 @@ def main() -> int:
         source = plugin.get("source")
         if isinstance(source, dict) and source.get("source") == "github":
             repo = source.get("repo", "")
+            sha = source.get("sha")
+            if sha and not re.match(r"^[0-9a-f]{40}$", sha):
+                errors.append(f"{where}: sha must be a full 40-character lowercase commit hash")
             if not re.match(r"^[\w.-]+/[\w.-]+$", repo):
                 errors.append(f"{where}: github repo '{repo}' must be owner/repo")
-            elif not offline and not remote_manifest_exists(repo, source.get("ref", "HEAD")):
+            elif not offline and not remote_manifest_exists(repo, source.get("sha") or source.get("ref", "HEAD")):
                 errors.append(f"{where}: {repo} has no readable .claude-plugin/plugin.json")
         elif not (isinstance(source, str) and source.startswith("./")):
             errors.append(f"{where}: unsupported source; use a github source or a ./ path")
