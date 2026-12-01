@@ -62,6 +62,25 @@
       "license": "MIT"
     },
     {
+      "name": "oral-exam-coach",
+      "source": {
+        "source": "github",
+        "repo": "andrealb022/oral-exam-coach"
+      },
+      "description": "Prepares students for oral exams from their course material: topic map, flashcards (Anki or HTML), mock oral exams with follow-up questions, a grade and progress tracking.",
+      "category": "education",
+      "tags": [
+        "study",
+        "oral-exam",
+        "flashcards",
+        "anki",
+        "students"
+      ],
+      "homepage": "https://github.com/andrealb022/oral-exam-coach",
+      "repository": "https://github.com/andrealb022/oral-exam-coach",
+      "license": "MIT"
+    },
+    {
       "name": "organize",
       "source": {
         "source": "github",
