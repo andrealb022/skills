@@ -38,6 +38,8 @@ Created and owned by their authors. I'm a contributor, and I list them here beca
 
 Skills from other authors are pinned to a reviewed commit, so their changes reach this catalog only after a check.
 
+My four skills are also on [Agensi](https://agensi.io), the skill marketplace for Claude Code, Codex, Cursor and other agents, with one-click install and automatic updates.
+
 ### Installation
 
 <details open>
@@ -120,6 +122,8 @@ Create e gestite dai rispettivi autori. Io sono un contributor e le includo perc
 | **Organize** | Mette ordine nel computer come vuoi tu: un breve onboarding, cartelle svuotate o divise in sezioni, rinomina intelligente, archiviazione dei file grandi, pulizia di Docker e cache. Chiede conferma prima di ogni azione. | [Attilio Di Vicino](https://github.com/Attilio-Di-Vicino) | [organize-skill](https://github.com/Attilio-Di-Vicino/organize-skill) |
 
 Le skill di altri autori sono bloccate su un commit verificato: le loro modifiche arrivano nel catalogo solo dopo un controllo.
+
+Le mie quattro skill sono anche su [Agensi](https://agensi.io), il marketplace di skill per Claude Code, Codex, Cursor e altri agenti, con installazione in un clic e aggiornamenti automatici.
 
 ### Installazione
 
